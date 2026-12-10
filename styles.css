@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(66, 99, 56);
+}
+
+nav{
+    font-size: 50px;
+    color: brown;
+    text-align: center; 
+    border: solid;
+    margin: 100px;
+}
+
+main{
+    border: solid;
+    padding: 15px;
+    max-width: 1000px;
+    margin: auto;
+    background-color: rgb(86, 160, 73);
+    font-size: 20px;
+}
+
+.Michael_Jackson{
+    margin: 15px;
+    width: 200px;
+    float: left;
+}
+
+.Thriller{
+    max-width: 1000px;
+    margin: auto;
+}
+
+article{
+    border: solid;
+    padding: 15px;
+    margin: 20px;
+    font-size: 26px;
+}
+
+iframe{
+    margin: 20px;
+    width: 90%;
+}
